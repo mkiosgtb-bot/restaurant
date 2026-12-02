@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register & Book a Table | L'AURELIA</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">L'AUREL<span>IA</span></a>
+       <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="offer.html">30% Off</a></li>
+        <li><a href="register.html" class="active">Reserve</a></li>
+      </ul>
+    </nav>
+    <a href="menu.html" class="btn btn-outline header-cta">View Menu</a>
+  </header>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Register & Reserve Your Table</h2>
+      <p>Complete the form below to confirm your reservation and unlock your 30% discount</p>
+    </div>
+
+    <div class="form-container">
+      <form action="thanks.html" method="get">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+20 015 00 999 444" required>
+        </div>
+
+        <div class="form-group">
+          <label>Number of Guests</label>
+          <select required>
+            <option value="">Select party size...</option>
+            <option>2 Guests (Romantic Table)</option>
+            <option>4 Guests</option>
+            <option>6 Guests</option>
+            <option>Private Lounge (8+ Guests)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Reservation Date</label>
+          <input type="date" required>
+        </div>
+
+        <div class="form-group">
+          <label>Promo Code</label>
+          <input type="text" value="AURELIA30" placeholder="Enter promo code">
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 16px;">Confirm Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/?hl=ar" target="_blank">Instagram</a>
+      <a href="https://web.facebook.com/?locale=ar_AR&_rdc=1&_rdr#" target="_blank">Facebook</a>
+      <a href="https://www.google.com/maps/@30.80192,30.9592064,10z?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank">Google Maps</a>
+      <a href="https://api.whatsapp.com/" target="_blank">Call Concierge <br> 015 00 999 444</a>
+      <a href="mailto:reservations@laurelia.com">reservations@laurelia.com</a>
+    </div>
+    <p>© 2026 L'AURELIA Fine Dining Restaurant. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
